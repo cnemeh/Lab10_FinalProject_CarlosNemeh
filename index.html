@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carlos Nemeh | Portfolio</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Source Sans 3', sans-serif;
+      background-color: #fdf6e3;
+      color: #111;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm" style="background-color: #274472;">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Carlos Nemeh</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#objective">Objective</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#science">Science</a></li>
+          <li class="nav-item"><a class="nav-link" href="#awards">Awards</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container-fluid d-flex flex-column min-vh-100">
+    <!-- HERO SECTION -->
+    <header class="flex-grow-1 d-flex flex-column justify-content-center align-items-center text-center">
+      <h1 id="nameTitle" onclick="cycleFont()">Carlos Nemeh</h1>
+      <p class="lead">Clinical Researcher & Aspiring Physician</p>
+      <a href="mailto:cnemeh14@gmail.com" class="btn btn-outline-info btn-sm">Get In Touch</a>
+    </header>
+
+    <main class="container my-5">
+      <section id="objective" class="mb-5 shadow p-4 rounded" data-aos="fade-up">
+        <h2>Objective</h2>
+        <p>To contribute my clinical research and data analysis experience to a dynamic translational research team, where I can apply my passion for healthcare innovation and strengthen my foundation for a future career in medicine.</p>
+      </section>
+
+      <section id="education" class="mb-5 shadow p-4 rounded" data-aos="fade-up">
+        <h2>Education</h2>
+        <div class="row align-items-center">
+          <div class="col-md-8">
+            <ul class="list-unstyled">
+              <li><strong>UC San Diego</strong> — B.S. Human Biology/Biological Anthropology, <em>June 2025</em></li>
+              <li><strong>UC San Diego</strong> — M.A.S. in Clinical Research, <em>June 2026</em></li>
+            </ul>
+          </div>
+          <div class="col-md-4 text-center">
+            <img src="CarlosNemehHeadshot.jpg" alt="Carlos Nemeh Headshot" class="img-fluid rounded-circle shadow" style="max-width: 180px;">
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="mb-5 shadow p-4 rounded" data-aos="fade-up">
+        <h2>Skills</h2>
+        <div class="row">
+          <div class="col-md-6">
+            <h5>Practical</h5>
+            <ul>
+              <li>EPIC - Patient data extraction and study design</li>
+              <li>Visage and Sectra - Radiomic image analysis</li>
+              <li>RNA-Seq design and interpretation</li>
+            </ul>
+          </div>
+          <div class="col-md-6">
+            <h5>Analytical</h5>
+            <ul>
+              <li>RStudio - regression, survival analysis, ANOVA</li>
+              <li>KEGG pathway enrichment</li>
+              <li>Radiomic biomarker interpretation</li>
+              <li>Systematic literature review</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="mb-5 shadow p-4 rounded" data-aos="fade-up">
+        <h2>Experience</h2>
+        <ul class="list-unstyled">
+          <li><strong>Motility Lab Research Assistant</strong> — UCSD ACTRI (Jul 2023 – Present)</li>
+          <li><strong>Head Coach</strong> — Soccer Shots (Oct 2023 – Jun 2024)</li>
+        </ul>
+      </section>
+
+      <section id="science" class="mb-5 shadow p-4 rounded" data-aos="fade-up">
+        <h2>Science Communication</h2>
+        <ul>
+          <li><a href="https://onlinelibrary.wiley.com/doi/10.1111/nmo.70085" target="_blank">Fibrosis in the hiatus of esophagus (Neurogastroenterology & Motility, 2025)</a></li>
+          <li><a href="https://eposters.ddw.org/ddw/2024/ddw-2024/416257/..." target="_blank">Functional dysphagia patients... (DDW 2024)</a></li>
+          <li><a href="https://eposters.ddw.org/ddw/2025/ddw-2025/4154311/..." target="_blank">Esophageal Hiatus in GERD Patients (DDW 2025)</a></li>
+          <li><a href="bimm143project.pdf" target="_blank">Gut Microbiome RNA-Seq Study — UCSD (2025)</a></li>
+        </ul>
+      </section>
+
+      <section id="awards" class="mb-5 shadow p-4 rounded" data-aos="fade-up">
+        <h2>Awards</h2>
+        <p>Eagle Scout</p>
+      </section>
+    </main>
+
+    <footer class="text-center py-3 border-top mt-auto">
+      <p class="small">&copy; 2025 Carlos Nemeh | <a href="mailto:cnemeh14@gmail.com">Contact Me</a></p>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>AOS.init();</script>
+  <script src="index.js"></script>
+</body>
+</html>
